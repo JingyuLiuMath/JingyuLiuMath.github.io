@@ -15,7 +15,7 @@ Here is an up-to-date version: [CV](https://www.overleaf.com/read/qphkmqpvjnqs#0
   * September 2022 – present
   * Advisors: Prof. [Yingzhou Li](https://yingzhouli.com/) and Prof. Weiguo Gao
 * Visiting Research Student, Department of Mathematics, The University of Manchester, Manchester, UK
-  * January 2026 - present
+  * January 2026 - November 2026
   * Advisor: Prof. [Stefan Güttel](https://guettel.com/)
 * B.S. in Mathematics and Applied Mathematics, School of Mathematical Sciences, Fudan University, Shanghai, China
   * September 2018 – June 2022

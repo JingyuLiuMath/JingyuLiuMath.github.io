@@ -9,6 +9,8 @@ author_profile: true
 
 ## Upcoming Presentations
 
+- Sketched Iterative Eigensolvers for Symmetric Eigenvalue Problems, Applied Mathematics Lunch Seminar, Peking University, Beijing China, December 2026.
+
 ## Oral Presentations
 
 - Sketch-and-Restart: Randomized Sketching in Quadrature-Based Restarting for Matrix Functions, Scientific Seminar at the University of Leeds, University of Leeds, Leeds UK, September 2026.
