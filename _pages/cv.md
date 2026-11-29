@@ -25,7 +25,7 @@ Here is an up-to-date version: [CV](https://www.overleaf.com/read/qphkmqpvjnqs#0
 
 * Student Travel Award, Annual Meeting 2026 of the United Kingdom and Republic of Ireland Section of SIAM (SIAM UKIE Annual Meeting 2026), 2026.06
 * Early Career Support Award, the 27th Conference of the International Linear Algebra Society (ILAS 2026), 2026.05
-* Scholarship for Visiting Doctoral Research~(No.~202506100162), China Scholarship Council, 2026.01-2026.11
+* Scholarship for Visiting Doctoral Research (No. 202506100162), China Scholarship Council, 2026.01-2026.11
 * Graduate International Academic Conference Funding, Fudan University, 2025.07
 
 ## Selected Awards
