@@ -9,10 +9,9 @@ author_profile: true
 
 ## Upcoming Presentations
 
-- Sketched Iterative Eigensolvers for Symmetric Eigenvalue Problems, Applied Mathematics Lunch Seminar, Peking University, Beijing China, December 2026.
-
 ## Oral Presentations
 
+- Sketched Iterative Eigensolvers for Symmetric Eigenvalue Problems, Applied Mathematics Lunch Seminar, Peking University, Beijing China, December 2026.
 - Sketch-and-Restart: Randomized Sketching in Quadrature-Based Restarting for Matrix Functions, Scientific Seminar at the University of Leeds, University of Leeds, Leeds UK, September 2026.
 - A Superfast Direct Solver for 2D Type-II Inverse Nonuniform Discrete Fourier Transform Based on Hierarchically Semiseparable Matrix, GAMM Workshop on Applied and Numerical Linear Algebra 2026, Otto von Guericke University, Magdeburg Germany, September 2026.
 - Approximate Inversion of Discrete Fourier Integral Operators via Hierarchically Semiseparable Matrix, Workshop on Approximate Computing in Numerical (Multi-)Linear Algebra, Otto von Guericke University, Magdeburg Germany, August 2026.
